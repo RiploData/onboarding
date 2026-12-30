@@ -1,0 +1,38 @@
+# Theme & Appearance
+theme = cyberdream
+background-opacity = 0.75
+window-decoration = auto
+# Optional: makes the padding look uniform on all sides
+window-padding-balance = true
+# Window Geometry
+window-padding-x = 10
+window-padding-y = 10
+window-height = 25
+window-width = 75
+fullscreen = false
+# Hide the traffic-light buttons but keep a slim, draggable titlebar strip
+macos-titlebar-style = transparent
+macos-window-buttons = hidden
+# Ghostty has no "center" option; stop it restoring an off-centre saved position
+# so macOS falls back to its default (near-centre) placement each launch
+window-save-state = never
+# Font
+font-family = "MesloLGS NF"
+font-size = 16
+# Mouse & Interaction
+mouse-hide-while-typing = true
+mouse-scroll-multiplier = 2
+# Shell Integration
+# Disables cursor/title control but keeps other features like prompt marking
+shell-integration-features = no-cursor,sudo,no-title
+# --- Keybindings ---
+# Cmd+D closes the terminal/split. Ctrl+D is left alone: it is the shell's
+# end-of-input and a key Orion uses.
+keybind = super+d=close_surface
+# Splits. Moving between them is Ghostty's default Cmd+Opt+arrows, so plain
+# Opt+arrows stay word jumps in shells, agents and Orion.
+keybind = super+shift+k=new_split:right
+keybind = super+shift+o=new_split:down
+# Custom Text Inputs
+# Fixes potential newline issues in some shells
+keybind = shift+enter=text:\n

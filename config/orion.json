@@ -1,0 +1,13 @@
+{
+  "ghostty_keybinds": true,
+  "linear_auto_attach": true,
+  "link_env_files": true,
+  "projects": {
+    "__REPO__": {
+      "base_branch": "dev",
+      "merge_method": "merge",
+      "setup_command": "just setup-worktree",
+      "worktree_containers": "remove+volumes"
+    }
+  }
+}
